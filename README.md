@@ -37,3 +37,6 @@ either:
    As of now it is able to do this much, after this we need to work out whether to add another model specifically to calculate and select the api's for querying the database or do it using the existing model. 
    Right now - 1 orchestrator agent, 1 model as tool and other tools are just pure python. 
    No need to use separate agent/model for contact validation or entry. 
+
+   <img width="955" height="802" alt="image" src="https://github.com/user-attachments/assets/d56785ef-2f8e-4635-a269-ade89ff7d7bc" />
+
